@@ -1,0 +1,20 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: orchestrator-simple
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${AS_ISSUER:http://localhost:9000}
+          jwk-set-uri: ${AS_JWKS:http://localhost:9000/oauth2/jwks}
+
+# Downstream atomic component (simple). The orchestrator relays the caller's bearer token to it.
+atomic:
+  base-url: ${ATOMIC_BASE_URL:http://localhost:8082}
+
+logging:
+  level:
+    org.springframework.security: INFO

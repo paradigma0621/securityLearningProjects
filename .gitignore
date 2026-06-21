@@ -1,0 +1,62 @@
+# ───────────────────────── Build output (Maven) ─────────────────────────
+target/
+build/
+out/
+*.jar
+*.war
+!**/src/**/*.jar
+.flattened-pom.xml
+
+# Compiled Java / JVM crash logs
+*.class
+hs_err_pid*
+replay_pid*
+
+# ───────────────────────────── IDEs ─────────────────────────────────────
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+# Eclipse / STS
+.project
+.classpath
+.settings/
+.apt_generated/
+.factorypath
+# VS Code
+.vscode/
+# NetBeans
+nbproject/
+nbactions.xml
+
+# ──────────────────────── Logs & scratch files ──────────────────────────
+*.log
+logs/
+tmp/
+*.tmp
+*.pid
+
+# ─────────────────────── Secrets / local overrides ──────────────────────
+# Never commit real credentials. Keep machine-specific config out of the repo.
+.env
+*.env
+**/application-local.yml
+**/application-local.yaml
+**/application-local.properties
+**/application-secret.yml
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+
+# ─────────────────────────── OS junk ────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini

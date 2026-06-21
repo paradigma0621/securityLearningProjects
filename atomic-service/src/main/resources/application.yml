@@ -1,0 +1,16 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: atomic-service-simple
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${AS_ISSUER:http://localhost:9000}
+          jwk-set-uri: ${AS_JWKS:http://localhost:9000/oauth2/jwks}
+
+logging:
+  level:
+    org.springframework.security: INFO
